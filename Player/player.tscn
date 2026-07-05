@@ -1,28 +1,236 @@
-[gd_scene load_steps=3 format=3 uid="uid://dri8od50aoatv"]
+[gd_scene format=3 uid="uid://dri8od50aoatv"]
 
 [ext_resource type="Script" uid="uid://h76erhwdeu88" path="res://Player/player.gd" id="1_4flbx"]
+[ext_resource type="Texture2D" uid="uid://d3bgnd377dkxy" path="res://Player/0_Fallen_Angels_Dying_000.png" id="2_1l10g"]
+[ext_resource type="Texture2D" uid="uid://13cvdhbe5dyx" path="res://Player/0_Fallen_Angels_Dying_001.png" id="3_6rl0i"]
+[ext_resource type="Texture2D" uid="uid://b5sakyuieh0nb" path="res://Player/0_Fallen_Angels_Dying_002.png" id="4_7x5p2"]
+[ext_resource type="Texture2D" uid="uid://c1g20ec312vfu" path="res://Player/0_Fallen_Angels_Dying_003.png" id="5_6eb1q"]
+[ext_resource type="Texture2D" uid="uid://b75qu2sqwxgh1" path="res://Player/0_Fallen_Angels_Dying_004.png" id="6_wvbyc"]
+[ext_resource type="Texture2D" uid="uid://bd08menwb2n8m" path="res://Player/0_Fallen_Angels_Dying_005.png" id="7_gvnt1"]
+[ext_resource type="Texture2D" uid="uid://chl7bis6gek6e" path="res://Player/0_Fallen_Angels_Dying_006.png" id="8_1kmt7"]
+[ext_resource type="Texture2D" uid="uid://5i4tet6rw1cd" path="res://Player/0_Fallen_Angels_Dying_007.png" id="9_c4i3b"]
+[ext_resource type="Texture2D" uid="uid://dkfd1tjdg86at" path="res://Player/0_Fallen_Angels_Dying_008.png" id="10_uvbbp"]
+[ext_resource type="Texture2D" uid="uid://bmv7xkalmcgxf" path="res://Player/0_Fallen_Angels_Dying_009.png" id="11_7v2uk"]
+[ext_resource type="Texture2D" uid="uid://c2ljqdbqhdner" path="res://Player/0_Fallen_Angels_Dying_010.png" id="12_m6nl3"]
+[ext_resource type="Texture2D" uid="uid://bmcgswe3k6p2a" path="res://Player/0_Fallen_Angels_Dying_011.png" id="13_8hx1r"]
+[ext_resource type="Texture2D" uid="uid://kdtwvukb2uce" path="res://Player/0_Fallen_Angels_Dying_012.png" id="14_qas3k"]
+[ext_resource type="Texture2D" uid="uid://bqy6r0w1y7qbb" path="res://Player/0_Fallen_Angels_Dying_013.png" id="15_ntwt4"]
+[ext_resource type="Texture2D" uid="uid://bdkr72rr1focl" path="res://Player/0_Fallen_Angels_Dying_014.png" id="16_kdg72"]
+[ext_resource type="Texture2D" uid="uid://4qap8k3dv2qn" path="res://Player/0_Fallen_Angels_Idle_000.png" id="17_qpoj2"]
+[ext_resource type="Texture2D" uid="uid://cf84codvx8ckq" path="res://Player/0_Fallen_Angels_Idle_001.png" id="18_3e3ym"]
+[ext_resource type="Texture2D" uid="uid://csarxil1j68qt" path="res://Player/0_Fallen_Angels_Idle_002.png" id="19_gxi5p"]
+[ext_resource type="Texture2D" uid="uid://jip5ocgjdl5s" path="res://Player/0_Fallen_Angels_Idle_003.png" id="20_yxu6j"]
+[ext_resource type="Texture2D" uid="uid://df0gc1g47ylfj" path="res://Player/0_Fallen_Angels_Idle_004.png" id="21_mdkl3"]
+[ext_resource type="Texture2D" uid="uid://bf2y4755t7423" path="res://Player/0_Fallen_Angels_Idle_005.png" id="22_68syb"]
+[ext_resource type="Texture2D" uid="uid://001uptuf4iah" path="res://Player/0_Fallen_Angels_Idle_006.png" id="23_x0uyb"]
+[ext_resource type="Texture2D" uid="uid://ow07ey1dphce" path="res://Player/0_Fallen_Angels_Idle_007.png" id="24_f8nak"]
+[ext_resource type="Texture2D" uid="uid://bt6of5yyogxdf" path="res://Player/0_Fallen_Angels_Idle_008.png" id="25_pqfba"]
+[ext_resource type="Texture2D" uid="uid://rkwj2psfvrr7" path="res://Player/0_Fallen_Angels_Idle_009.png" id="26_lgaa7"]
+[ext_resource type="Texture2D" uid="uid://ckslncox2clhl" path="res://Player/0_Fallen_Angels_Idle_010.png" id="27_lfyh2"]
+[ext_resource type="Texture2D" uid="uid://bvcr6vrka53d7" path="res://Player/0_Fallen_Angels_Idle_011.png" id="28_soeee"]
+[ext_resource type="Texture2D" uid="uid://cphr6d4tq1abd" path="res://Player/0_Fallen_Angels_Idle_012.png" id="29_o5r0w"]
+[ext_resource type="Texture2D" uid="uid://mywcggtcb1dj" path="res://Player/0_Fallen_Angels_Idle_013.png" id="30_qns6m"]
+[ext_resource type="Texture2D" uid="uid://b0m40tlgblipd" path="res://Player/0_Fallen_Angels_Idle_014.png" id="31_fatyj"]
+[ext_resource type="Texture2D" uid="uid://vdy77kpgi6p4" path="res://Player/0_Fallen_Angels_Idle_015.png" id="32_32uw3"]
+[ext_resource type="Texture2D" uid="uid://cxoq74fr266f7" path="res://Player/0_Fallen_Angels_Idle_016.png" id="33_ac8n6"]
+[ext_resource type="Texture2D" uid="uid://cbkoyo50va7af" path="res://Player/0_Fallen_Angels_Idle_017.png" id="34_3bga3"]
+[ext_resource type="Texture2D" uid="uid://c18ngcsijjf1g" path="res://Player/0_Fallen_Angels_Running_000.png" id="35_lhliw"]
+[ext_resource type="Texture2D" uid="uid://c5h6anf6p8l6a" path="res://Player/0_Fallen_Angels_Running_001.png" id="36_11wp0"]
+[ext_resource type="Texture2D" uid="uid://cc54ae0pcohgw" path="res://Player/0_Fallen_Angels_Running_002.png" id="37_11slg"]
+[ext_resource type="Texture2D" uid="uid://dfyoro85rub13" path="res://Player/0_Fallen_Angels_Running_003.png" id="38_t7sh4"]
+[ext_resource type="Texture2D" uid="uid://dgsl8hdv7d734" path="res://Player/0_Fallen_Angels_Running_004.png" id="39_fhogf"]
+[ext_resource type="Texture2D" uid="uid://b5g6o5i5roxom" path="res://Player/0_Fallen_Angels_Running_005.png" id="40_286oo"]
+[ext_resource type="Texture2D" uid="uid://ctfh7sq5k7jht" path="res://Player/0_Fallen_Angels_Running_006.png" id="41_k84o0"]
+[ext_resource type="Texture2D" uid="uid://b2rvlxq0qjwmm" path="res://Player/0_Fallen_Angels_Running_007.png" id="42_vx8o5"]
+[ext_resource type="Texture2D" uid="uid://wu1pktlyuuhm" path="res://Player/0_Fallen_Angels_Running_008.png" id="43_w5pua"]
+[ext_resource type="Texture2D" uid="uid://c0ts3ayves6ge" path="res://Player/0_Fallen_Angels_Running_009.png" id="44_ca054"]
+[ext_resource type="Texture2D" uid="uid://dngbxvjewkxgd" path="res://Player/0_Fallen_Angels_Running_010.png" id="45_6xaqw"]
+[ext_resource type="Texture2D" uid="uid://ev8tcirgn3nf" path="res://Player/0_Fallen_Angels_Running_011.png" id="46_skhd2"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7dm0k"]
-size = Vector2(30, 30)
+size = Vector2(64.625, 64)
 
-[node name="Player" type="CharacterBody2D" groups=["Player"]]
+[sub_resource type="SpriteFrames" id="SpriteFrames_k53q1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_1l10g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_6rl0i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_7x5p2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_6eb1q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_wvbyc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_gvnt1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_1kmt7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_c4i3b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_uvbbp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_7v2uk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_m6nl3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_8hx1r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_qas3k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_ntwt4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_kdg72")
+}],
+"loop": 0,
+"name": &"Death",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("17_qpoj2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_3e3ym")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_gxi5p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_yxu6j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_mdkl3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_68syb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_x0uyb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_f8nak")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_pqfba")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_lgaa7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_lfyh2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_soeee")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_o5r0w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_qns6m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_fatyj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_32uw3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_ac8n6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_3bga3")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 18.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("35_lhliw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_11wp0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_11slg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_t7sh4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_fhogf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_286oo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_k84o0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_vx8o5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_w5pua")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_ca054")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_6xaqw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_skhd2")
+}],
+"loop": 1,
+"name": &"Walk",
+"speed": 12.0
+}]
+
+[node name="Player" type="CharacterBody2D" unique_id=1238481434 groups=["Player"]]
 collision_mask = 4
 motion_mode = 1
 slide_on_ceiling = false
 script = ExtResource("1_4flbx")
+metadata/_edit_lock_ = true
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=693779500]
 shape = SubResource("RectangleShape2D_7dm0k")
 
-[node name="ColorRect" type="ColorRect" parent="."]
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -15.0
-offset_top = -15.0
-offset_right = 15.0
-offset_bottom = 15.0
-grow_horizontal = 2
-grow_vertical = 2
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1922410042]
+position = Vector2(2.3841858e-07, -4.7683716e-07)
+scale = Vector2(0.09872551, 0.097057655)
+sprite_frames = SubResource("SpriteFrames_k53q1")
+animation = &"Walk"
+
+[node name="HealthBarContainer" type="Node2D" parent="." unique_id=550342232]
+
+[node name="BarBackground" type="ColorRect" parent="HealthBarContainer" unique_id=741997391]
+offset_left = -24.0
+offset_top = -40.0
+offset_right = 26.0
+offset_bottom = -32.0
+color = Color(0.1, 0.1, 0.1, 1)
+
+[node name="BarFill" type="ColorRect" parent="HealthBarContainer" unique_id=527495091]
+offset_left = -24.0
+offset_top = -40.0
+offset_right = 26.0
+offset_bottom = -32.0
+color = Color(0.2, 0.9, 0.2, 1)

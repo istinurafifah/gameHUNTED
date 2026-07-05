@@ -1,47 +1,220 @@
-[gd_scene load_steps=6 format=3 uid="uid://cil2tj1i7s3e6"]
+[gd_scene format=3 uid="uid://cil2tj1i7s3e6"]
 
 [ext_resource type="Script" uid="uid://c7fuyradtjdbw" path="res://Enemy/enemy.gd" id="1_7k104"]
+[ext_resource type="Texture2D" uid="uid://c66lx6ri2j7nu" path="res://Enemy/0_Forest_Ranger_Shooting_000.png" id="2_hn3jj"]
 [ext_resource type="Script" uid="uid://bec48ccg23rm3" path="res://Scripts/machine_state.gd" id="2_px1sc"]
+[ext_resource type="Texture2D" uid="uid://dbsn4343j0lr8" path="res://Enemy/0_Forest_Ranger_Shooting_001.png" id="3_4x2ye"]
 [ext_resource type="Script" uid="uid://c3am8gly78vjr" path="res://Enemy/States/idle.gd" id="3_am0pq"]
 [ext_resource type="Script" uid="uid://bb7kc7kcnfm4w" path="res://Enemy/States/follow.gd" id="4_eqilm"]
+[ext_resource type="Texture2D" uid="uid://bp3qsl0ctx52l" path="res://Enemy/0_Forest_Ranger_Shooting_002.png" id="4_sacau"]
+[ext_resource type="Texture2D" uid="uid://nm6010ec1udp" path="res://Enemy/0_Forest_Ranger_Shooting_003.png" id="5_1jqyf"]
+[ext_resource type="Script" uid="uid://32muhhcbe02t" path="res://Enemy/States/attack.gd" id="5_atk001"]
+[ext_resource type="Texture2D" uid="uid://mb7d82aglhyd" path="res://Enemy/0_Forest_Ranger_Shooting_004.png" id="6_cv7pl"]
+[ext_resource type="Texture2D" uid="uid://bgkp0001g7e45" path="res://Enemy/0_Forest_Ranger_Shooting_005.png" id="7_aac83"]
+[ext_resource type="Texture2D" uid="uid://clhesk57url17" path="res://Enemy/0_Forest_Ranger_Shooting_006.png" id="8_mp4wa"]
+[ext_resource type="Texture2D" uid="uid://413nsbsyjmxw" path="res://Enemy/0_Forest_Ranger_Shooting_007.png" id="9_ij3fd"]
+[ext_resource type="Texture2D" uid="uid://dg828pg366oak" path="res://Enemy/0_Forest_Ranger_Shooting_008.png" id="10_wl47x"]
+[ext_resource type="Texture2D" uid="uid://1i248cljlll" path="res://Enemy/0_Forest_Ranger_Idle_000.png" id="11_pgmm0"]
+[ext_resource type="Texture2D" uid="uid://dw0kjfc2b7y07" path="res://Enemy/0_Forest_Ranger_Idle_001.png" id="12_8hh8w"]
+[ext_resource type="Texture2D" uid="uid://c5ur868nj4oj0" path="res://Enemy/0_Forest_Ranger_Idle_002.png" id="13_5dnw2"]
+[ext_resource type="Texture2D" uid="uid://bebdqmnf4tsvd" path="res://Enemy/0_Forest_Ranger_Idle_003.png" id="14_apam6"]
+[ext_resource type="Texture2D" uid="uid://de0isqdrudwyo" path="res://Enemy/0_Forest_Ranger_Idle_004.png" id="15_2hxnk"]
+[ext_resource type="Texture2D" uid="uid://b3prqux7lrqso" path="res://Enemy/0_Forest_Ranger_Idle_005.png" id="16_y8bxa"]
+[ext_resource type="Texture2D" uid="uid://bxyi3wgkm3cyw" path="res://Enemy/0_Forest_Ranger_Idle_006.png" id="17_8sqp4"]
+[ext_resource type="Texture2D" uid="uid://rnodh2ksbpcs" path="res://Enemy/0_Forest_Ranger_Idle_007.png" id="18_gogng"]
+[ext_resource type="Texture2D" uid="uid://d2h67vnuqc8fq" path="res://Enemy/0_Forest_Ranger_Idle_008.png" id="19_olddw"]
+[ext_resource type="Texture2D" uid="uid://ca8mfa3fgpudv" path="res://Enemy/0_Forest_Ranger_Idle_009.png" id="20_n4d3q"]
+[ext_resource type="Texture2D" uid="uid://drbos3ebcxdp2" path="res://Enemy/0_Forest_Ranger_Idle_010.png" id="21_wsemh"]
+[ext_resource type="Texture2D" uid="uid://cwk71cg0hg2hh" path="res://Enemy/0_Forest_Ranger_Idle_011.png" id="22_osmhk"]
+[ext_resource type="Texture2D" uid="uid://dkapbnxcenh8w" path="res://Enemy/0_Forest_Ranger_Idle_012.png" id="23_5nfib"]
+[ext_resource type="Texture2D" uid="uid://b2tji63wh148n" path="res://Enemy/0_Forest_Ranger_Idle_013.png" id="24_72q1i"]
+[ext_resource type="Texture2D" uid="uid://c4nn5gp10tcjs" path="res://Enemy/0_Forest_Ranger_Idle_014.png" id="25_jxcty"]
+[ext_resource type="Texture2D" uid="uid://bej7oayqsg3yf" path="res://Enemy/0_Forest_Ranger_Idle_015.png" id="26_hwshx"]
+[ext_resource type="Texture2D" uid="uid://ck878kleqarh" path="res://Enemy/0_Forest_Ranger_Idle_016.png" id="27_amuv1"]
+[ext_resource type="Texture2D" uid="uid://dq4wwyuggfowh" path="res://Enemy/0_Forest_Ranger_Idle_017.png" id="28_lrgyr"]
+[ext_resource type="Texture2D" uid="uid://cxbcpd7detotq" path="res://Enemy/0_Forest_Ranger_Running_000.png" id="29_djnvu"]
+[ext_resource type="Texture2D" uid="uid://slk3dwsj2igp" path="res://Enemy/0_Forest_Ranger_Running_001.png" id="30_7s1du"]
+[ext_resource type="Texture2D" uid="uid://p8k5ibmis05f" path="res://Enemy/0_Forest_Ranger_Running_002.png" id="31_7ymd8"]
+[ext_resource type="Texture2D" uid="uid://d2fkhhdu6n3p" path="res://Enemy/0_Forest_Ranger_Running_003.png" id="32_15kcr"]
+[ext_resource type="Texture2D" uid="uid://duyfr7cwo6wiu" path="res://Enemy/0_Forest_Ranger_Running_004.png" id="33_becsu"]
+[ext_resource type="Texture2D" uid="uid://ckgug2sa8t5rr" path="res://Enemy/0_Forest_Ranger_Running_005.png" id="34_ly8sk"]
+[ext_resource type="Texture2D" uid="uid://cjk52h211w701" path="res://Enemy/0_Forest_Ranger_Running_006.png" id="35_50oax"]
+[ext_resource type="Texture2D" uid="uid://c2fkgdvt2jt3c" path="res://Enemy/0_Forest_Ranger_Running_007.png" id="36_wibfg"]
+[ext_resource type="Texture2D" uid="uid://dyd4iusiia6ky" path="res://Enemy/0_Forest_Ranger_Running_008.png" id="37_twnkc"]
+[ext_resource type="Texture2D" uid="uid://dvxk2gyfp1tir" path="res://Enemy/0_Forest_Ranger_Running_009.png" id="38_vq8jh"]
+[ext_resource type="Texture2D" uid="uid://bw3lro35wqjpb" path="res://Enemy/0_Forest_Ranger_Running_010.png" id="39_4w7y5"]
+[ext_resource type="Texture2D" uid="uid://dab4jpp53s7aw" path="res://Enemy/0_Forest_Ranger_Running_011.png" id="40_nowpr"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0xm2m"]
-size = Vector2(30, 30)
+size = Vector2(99, 95)
 
-[node name="Enemy" type="CharacterBody2D" groups=["Enemy"]]
+[sub_resource type="SpriteFrames" id="SpriteFrames_qwc0f"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_hn3jj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_4x2ye")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_sacau")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_1jqyf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_cv7pl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_aac83")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_mp4wa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_ij3fd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_wl47x")
+}],
+"loop": 1,
+"name": &"Attack",
+"speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_pgmm0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_8hh8w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_5dnw2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_apam6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_2hxnk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_y8bxa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_8sqp4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_gogng")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_olddw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_n4d3q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_wsemh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_osmhk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_5nfib")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_72q1i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_jxcty")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_hwshx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_amuv1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_lrgyr")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 18.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("29_djnvu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_7s1du")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_7ymd8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_15kcr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_becsu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_ly8sk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_50oax")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_wibfg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_twnkc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_vq8jh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_4w7y5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_nowpr")
+}],
+"loop": 1,
+"name": &"Run",
+"speed": 12.0
+}]
+
+[node name="Enemy" type="CharacterBody2D" unique_id=1075953426 groups=["Enemy"]]
 light_mask = 0
 visibility_layer = 2
 collision_layer = 2
 collision_mask = 4
 script = ExtResource("1_7k104")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1165639016]
+position = Vector2(-1, 0)
+scale = Vector2(1.1, 1.1)
 shape = SubResource("RectangleShape2D_0xm2m")
 
-[node name="ColorRect" type="ColorRect" parent="."]
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -15.0
-offset_top = -15.0
-offset_right = 15.0
-offset_bottom = 15.0
-grow_horizontal = 2
-grow_vertical = 2
-color = Color(0.980392, 0.67451, 0, 1)
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1899165117]
+position = Vector2(2.3841858e-07, -5)
+scale = Vector2(0.194, 0.18)
+sprite_frames = SubResource("SpriteFrames_qwc0f")
+animation = &"Idle"
 
-[node name="StateMachine" type="Node2D" parent="." node_paths=PackedStringArray("init_state")]
+[node name="StateMachine" type="Node2D" parent="." unique_id=153217252 node_paths=PackedStringArray("init_state")]
 script = ExtResource("2_px1sc")
 init_state = NodePath("Idle")
 
-[node name="Idle" type="Node" parent="StateMachine" node_paths=PackedStringArray("enemy")]
+[node name="Idle" type="Node" parent="StateMachine" unique_id=652228082 node_paths=PackedStringArray("enemy")]
 script = ExtResource("3_am0pq")
 enemy = NodePath("../..")
 metadata/_custom_type_script = "uid://c3am8gly78vjr"
 
-[node name="Follow" type="Node" parent="StateMachine" node_paths=PackedStringArray("enemy")]
+[node name="Follow" type="Node" parent="StateMachine" unique_id=584889466 node_paths=PackedStringArray("enemy")]
 script = ExtResource("4_eqilm")
 enemy = NodePath("../..")
 metadata/_custom_type_script = "uid://bb7kc7kcnfm4w"
+
+[node name="Attack" type="Node" parent="StateMachine" unique_id=596788095 node_paths=PackedStringArray("enemy")]
+script = ExtResource("5_atk001")
+enemy = NodePath("../..")
